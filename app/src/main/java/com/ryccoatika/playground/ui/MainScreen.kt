@@ -15,24 +15,20 @@ fun MainRoute() {
 }
 
 @Composable
-private fun MainScreen(
-    modifier: Modifier = Modifier
-) {
+private fun MainScreen(modifier: Modifier = Modifier) {
     Scaffold(
         modifier = modifier,
     ) { paddingValues ->
         Column(
-            modifier = Modifier
-                .padding(paddingValues = paddingValues)
-                .padding(16.dp)
+            modifier =
+                Modifier
+                    .padding(paddingValues = paddingValues)
+                    .padding(16.dp),
         ) {
             Text(text = "Main Screen")
         }
     }
 }
-
-
-
 
 @PreviewScreenSizes
 @Composable

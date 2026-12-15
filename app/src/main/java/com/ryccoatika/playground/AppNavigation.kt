@@ -7,17 +7,17 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import com.ryccoatika.playground.ui.MainRoute
 
-internal sealed class Screen(val route: String) {
+internal sealed class Screen(
+    val route: String,
+) {
     object Main : Screen("main")
 }
 
 @Composable
-fun AppNavigation(
-    navController: NavHostController,
-) {
+fun AppNavigation(navController: NavHostController) {
     NavHost(
         navController = navController,
-        startDestination = Screen.Main.route
+        startDestination = Screen.Main.route,
     ) {
         addMainScreen()
     }
